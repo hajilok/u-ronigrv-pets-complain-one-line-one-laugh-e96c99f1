@@ -8,4 +8,4 @@ A pet's complaint about its human, in the animal's voice: the human
 photographs its food before it eats, and the house's only influencer gets
 paid in kibble.
 
-`main.ts` writes the line (111 characters) to `/output/entry.txt`.
+`main.ts` writes the line (105 characters) to `/output/entry.txt`.
